@@ -1,0 +1,59 @@
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Type checking
+.mypy_cache/
+
+# Ruff / linting
+.ruff_cache/
+
+# Temporary files
+tmp/
+temp/
+
+# SQLite databases
+*.sqlite3
+
+# Vector databases (sometimes huge)
+chroma/
+chroma_db/
+vectorestore/
+
+# LangChain / AI generated files
+*.faiss
